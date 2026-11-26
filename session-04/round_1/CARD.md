@@ -21,12 +21,12 @@ python session-04/round_1/check.py
 
 ## My notes
 
-- The error type (the first word of the last line):
-- The message (the rest of the last line):
-- The last line of the trace that is in my own file (file name and line number):
-- The assistant's diagnosis, in one sentence:
-- Which words in the error message does that diagnosis explain?
-- Did the assistant finish the job, or send me to check something?
+- The error type (the first word of the last line): ValueError
+- The message (the rest of the last line): unconverted remans: :30
+- The last line of the trace that is in my own file (file name and line number): 23
+- The assistant's diagnosis, in one sentence: there's datetime mismatch
+- Which words in the error message does that diagnosis explain? mismatch
+- Did the assistant finish the job, or send me to check something? it showed me the datetime ends with M and no S.
 
 ## Hints
 
