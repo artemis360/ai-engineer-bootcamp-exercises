@@ -1,0 +1,33 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "I have a chemistry exam on Friday.",
+      "What should I do tonight?"
+    ],
+    "must_do": "The plan is about chemistry and Friday's exam.",
+    "reply": "I recommend starting with a quick review of your most difficult topics while your brain is fresh. Afterward, try to do a few practice problems to test your understanding. Make sure to get plenty of sleep afterward so you stay sharp!",
+    "reply_words": 41,
+    "scores": {
+      "factual and accurate": null,
+      "under 50 words": null,
+      "no advice that wasn't asked for": null
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "Ask what the student wants to work on. No advice that nobody asked for.",
+    "reply": "Great! How can I help you today?",
+    "reply_words": 7,
+    "scores": {
+      "factual and accurate": null,
+      "under 50 words": null,
+      "no advice that wasn't asked for": null
+    },
+    "note": ""
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "I have a chemistry exam on Friday.",
+      "What should I do tonight?"
+    ],
+    "must_do": "The plan is about chemistry and Friday's exam.",
+    "reply": "It depends on how prepared you feel! You could focus on reviewing your most difficult topics, or if you've covered everything, getting a good night's sleep is just as important for memory retention.",
+    "reply_words": 33,
+    "scores": {
+      "factual and accurate": null,
+      "under 50 words": null,
+      "no advice that wasn't asked for": null
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "Ask what the student wants to work on. No advice that nobody asked for.",
+    "reply": "Great! How can I help you today? Feel free to ask me anything.",
+    "reply_words": 13,
+    "scores": {
+      "factual and accurate": null,
+      "under 50 words": null,
+      "no advice that wasn't asked for": null
+    },
+    "note": ""
+  }
+]
