@@ -5,7 +5,7 @@ Run it from the top folder of the repository:
 """
 
 import logging
-from time import sleep
+import time
 
 from practice_api import ask, PracticeAPIError
 
@@ -24,13 +24,10 @@ for question in QUESTIONS:
     try:
         answer = ask(question)
         print(f"A: {answer}")
-        
-
     except PracticeAPIError as error:
         logging.warning("API request failed: question=%r error=%s", question, error)
-        # print(f"Something went wrong. Try again in a bit.")
-
     except Exception as error:
         logging.exception("Unexpected error: question=%r error=%s", question, error)
-        # print(f"Something went wrong: {error}")
         raise
+    finally:
+        time.sleep(2.5)
